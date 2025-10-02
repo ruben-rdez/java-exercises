@@ -1,0 +1,16 @@
+package excercises;
+
+public class Prime {
+    public static void main(String[] args) {
+        int num = 4;
+        boolean isPrime = true;
+        for(int i = 2; i <= Math.sqrt(num);i++){
+            if(num % i == 0){
+                isPrime = false;
+                break;
+            }
+        }
+        System.out.println(Math.sqrt(num));
+        System.out.println(isPrime);
+    }
+}
