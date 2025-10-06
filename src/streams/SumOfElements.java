@@ -16,5 +16,11 @@ public class SumOfElements {
                 .reduce(1, (a, b) -> (a * b));
 
         System.out.println("Product of elements: " + productOfElements);
+
+        int sumElements = numbers.stream()
+                .mapToInt(Integer::intValue)
+                .sum();
+
+        System.out.println(sumElements);
     }
 }
