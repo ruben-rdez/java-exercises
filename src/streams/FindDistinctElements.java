@@ -19,8 +19,7 @@ public class FindDistinctElements {
         Set<Integer> setDistinctElements = new HashSet<>(numbers);
         System.out.println(setDistinctElements);
 
-        Set<Integer> setElements = numbers.stream()
-                .collect(Collectors.toSet());
+        Set<Integer> setElements = new HashSet<>(numbers);
         System.out.println(setElements);
     }
 }
